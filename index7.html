@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Grid</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #fff;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            width: 700px;
+            margin: auto;
+        }
+
+        .box {
+            height: 150px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            font-weight: bold;
+            color: white;
+            border-radius: 5px;
+        }
+
+        /* Colors */
+        .b1 { background: #00c9ff; }
+        .b2 { background: #f44300; }
+        .b3 { background: #4367db; }
+        .b4 { background: #ffd600; color:#fff; }
+        .b5 { background: #7a21c6; }
+        .b6 { background: #28b643; }
+        .b7 { background: #ff8a65; }
+        .b8 { background: #28a89e; }
+        .b9 { background: #6b0c0c; }
+    </style>
+</head>
+<body>
+
+    <h1>Simple Grid</h1>
+
+    <div class="grid">
+        <div class="box b2">2.</div>
+        <div class="box b3">3.</div>
+        <div class="box b4">4.</div>
+
+        <div class="box b5">5.</div>
+        <div class="box b6">6.</div>
+        <div class="box b1">1.</div>
+
+        <div class="box b7">7.</div>
+        <div class="box b8">8.</div>
+        <div class="box b9">9.</div>
+    </div>
+
+</body>
+</html>
